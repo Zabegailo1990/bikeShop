@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+@import './_fonts.css';
+@import './_theme.css';
+@import 'swiper/css';

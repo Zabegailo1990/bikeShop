@@ -1,0 +1,8 @@
+@theme {
+    --font-roboto: Roboto, 'sans-serif';
+    --font-montserrat: Montserrat, 'sans-serif';
+
+    --breakpoint-sm: 320px;
+    --breakpoint-md: 1024px;
+    --breakpoint-lg: 1540px;
+}

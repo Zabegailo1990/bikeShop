@@ -1,0 +1,479 @@
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Black.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-LightItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Light.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-ExtraLightItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Bold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Medium.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-ExtraBold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-ExtraBold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-BoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-BoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-ExtraLight.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-ExtraBoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-ExtraBoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Italic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Italic.woff') format('woff');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-BlackItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Regular.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-MediumItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-Thin.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-ThinItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-SemiBold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src:
+        url('@/shared/assets/fonts/Montserrat-SemiBoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/Montserrat-SemiBoldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Bold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraBoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraBoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-BoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-BoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-BlackItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Black.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraBold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraBold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraLightItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Medium.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-SemiBoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-SemiBoldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Thin.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Regular.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Light.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-ThinItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-LightItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-MediumItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-SemiBold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-Italic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-Italic.woff') format('woff');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraLight.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoCondensed-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-BoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-BoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraLightItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Italic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Italic.woff') format('woff');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraBoldItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraBoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraLight.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Black.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraBold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-ExtraBold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-BlackItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Bold.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Light.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Medium.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src:
+        url('@/shared/assets/fonts/RobotoSemiCondensed-LightItalic.woff2') format('woff2'),
+        url('@/shared/assets/fonts/RobotoSemiCondensed-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
