@@ -1,7 +1,6 @@
 import type { AnimationConfig } from '@/shared/lib/animations';
 import type { styles } from '../ui/menu.styles';
 import type { VariantProps } from 'tailwind-variants';
-import type { PropsWithChildren } from 'react';
 
 export type MenuStylesProps = VariantProps<typeof styles>;
 

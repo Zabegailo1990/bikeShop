@@ -1,6 +1,5 @@
 import { Input } from '@/shared/ui/input';
 import { styles } from './search-mobile.styles';
-import { Icon } from '@/shared/ui/icon';
 import type { SearchProps } from '../model/types';
 
 export const MobileSearch = ({ className }: SearchProps) => {
