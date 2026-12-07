@@ -1,2 +1,2 @@
-export { MobileSearch } from './ui/mobile-search/MobileSearch';
-export { DesktopSearch } from './ui/desktop-search/DesktopSearch';
+export { MobileSearch } from './ui/MobileSearch';
+export { DesktopSearch } from './ui/DesktopSearch';
