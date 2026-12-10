@@ -9,5 +9,5 @@ export const Icon = ({ className, name, color }: IconProps) => {
 
     if (!Component) return null;
 
-    return <Component className={tw.base({ class: className })} />;
+    return <Component className={tw.base({ className })} />;
 };

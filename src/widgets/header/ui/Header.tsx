@@ -24,15 +24,6 @@ export const Header = ({ onOpen }: HeaderProps) => {
                     </button>
                     <Logo className={tw.logo()} />
                     <DesktopSearch />
-                    <button
-                        className={tw.button()}
-                        type="button"
-                    >
-                       <Icon
-                            className={tw.iconMenu()}
-                            name="shopping-bag"
-                        /> 
-                    </button>
                 </div>
             </Container>
         </div>

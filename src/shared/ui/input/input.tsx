@@ -1,12 +1,9 @@
-import type { InputProps } from '../model/input.types';
-import { styles } from './input.styles';
+import type { InputProps } from './model/input.types';
 
 export const Input = ({ value, onValueChange, placeholder, className }: InputProps) => {
-    const tw = styles();
-
     return (
         <input
-            className={tw.input({ className })}
+            className={className}
             type="text"
             value={value}
             onChange={(e) => onValueChange?.(e.target.value)}

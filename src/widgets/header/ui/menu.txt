@@ -1,0 +1,17 @@
+src/
+├── widgets/
+│   └── header/
+│       ├── ui/
+│       │   ├── Header.tsx
+│       │   └── MegaMenu.tsx       <-- Само меню находится здесь
+│       └── index.ts
+├── features/
+│   ├── add-to-cart/               <-- Кнопка "ADD TO CART"
+│   └── toggle-wishlist/           <-- Кнопка с сердечком
+├── entities/
+│   └── product/
+│       └── ui/
+│           └── ProductCard.tsx    <-- Карточка велосипеда в меню
+└── shared/
+    └── ui/
+        └── Badge.tsx              <-- Бейджи sale, new, hot

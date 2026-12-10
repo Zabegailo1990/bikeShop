@@ -9,7 +9,7 @@ export const styles = tv({
 
         overlay: `absolute inset-0 z-2 bg-black/40`,
 
-        header: `px-[20px] py-[22px]`,
+        header: `border-b border-[#e3e4eb] px-[20px] py-[22px]`,
         headerRow: `flex items-center`,
         headerTitle: `text-[17px] leading-[1] font-bold text-[#282828] uppercase`,
         headerButton: `mr-[16px] cursor-pointer`,
@@ -17,9 +17,9 @@ export const styles = tv({
 
         search: `mt-[22px]`,
 
-        item: `box-border border-t border-[#e3e4eb]`,
-        itemButton: `font-montserrat relative flex h-[50px] w-full cursor-pointer items-center pr-[20px] pl-[20px] text-[12px] text-[#282828] uppercase`,
-        itemIcon: `absolute top-1/2 right-[20px] h-[10px] w-[10px] -translate-y-1/2 transition-transform duration-300 ease-in-out`,
+        item: ``,
+        itemButton: `font-montserrat flex h-[50px] w-full cursor-pointer items-center justify-between border-b border-[#e3e4eb] pr-[20px] pl-[20px] text-[12px] text-[#282828] uppercase`,
+        itemIcon: `h-[10px] w-[10px] transition-transform duration-300 ease-in-out`,
     },
     variants: {
         level: {

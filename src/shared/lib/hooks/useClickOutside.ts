@@ -1,18 +1,20 @@
-import { type RefObject, useEffect } from 'react';
+import { type RefObject, useEffect, useRef } from 'react';
 
-interface Params<T extends HTMLElement> {
-    ref: RefObject<T | null>;
-    handler: (event: PointerEvent) => void;
-}
+export const useClickOutside = <T extends HTMLElement>(
+    ref: RefObject<T | null>,
+    handler: (event: PointerEvent) => void,
+) => {
+    const handlerRef = useRef(handler);
+    handlerRef.current = handler;
 
-export const useClickOutside = <T extends HTMLElement>({ ref, handler }: Params<T>) => {
     useEffect(() => {
         const listener = (event: PointerEvent) => {
-            if (!ref.current || ref.current.contains(event.target as Node)) {
+            const target = event.target;
+            if (!ref.current || !(target instanceof Node) || ref.current.contains(target)) {
                 return;
             }
 
-            handler(event);
+            handlerRef.current(event);
         };
 
         document.addEventListener('pointerdown', listener);
@@ -20,5 +22,5 @@ export const useClickOutside = <T extends HTMLElement>({ ref, handler }: Params<
         return () => {
             document.removeEventListener('pointerdown', listener);
         };
-    }, [handler]);
+    }, [ref]);
 };

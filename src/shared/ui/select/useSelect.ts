@@ -89,7 +89,7 @@ export const useSelect = ({ options }: UseSelect) => {
     };
 
     //useClickOutside
-    useClickOutside({ ref, handler: close });
+    useClickOutside(ref, close);
 
     return {
         ref,

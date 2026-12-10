@@ -1,6 +1,7 @@
 import type { AnimationConfig } from '@/shared/lib/animations';
 import type { styles } from '../ui/menu.styles';
 import type { VariantProps } from 'tailwind-variants';
+import type { RefObject } from 'react';
 
 export type MenuStylesProps = VariantProps<typeof styles>;
 
@@ -13,6 +14,7 @@ export type MenuItem = {
 
 export type MenuProps = {
     className?: string;
+    ref: RefObject<HTMLDivElement | null>;
     onClose: () => void;
 };
 

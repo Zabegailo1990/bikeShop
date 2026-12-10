@@ -8,13 +8,14 @@ export const DesktopSearch = () => {
     const [isActive, setIsActive] = useState(false);
     const ref = useRef<HTMLDivElement>(null);
     const tw = styles();
-    useClickOutside({ ref, handler: () => setIsActive(false) });
+    useClickOutside(ref, () => setIsActive(false));
 
     return (
         <div
             className={tw.base()}
             ref={ref}
         >
+            <Input className={tw.input()} />
             <button
                 className={tw.button()}
                 type="button"
@@ -22,10 +23,6 @@ export const DesktopSearch = () => {
             >
                 <Icon name="search" />
             </button>
-            <Input
-                className={tw.input()}
-                elementSlot={true}
-            />
         </div>
     );
 };

@@ -1,10 +1,6 @@
 import { tv } from 'tailwind-variants';
 
 export const styles = tv({
-    slots: {
-        // input: `relative h-[44px] overflow-hidden rounded-full *:box-border`,
-        input: `h-full w-full text-[12px] outline-0`,
-    },
 
     variants: {
         // theme: {
