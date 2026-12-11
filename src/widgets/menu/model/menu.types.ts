@@ -1,4 +1,3 @@
-import type { AnimationConfig } from '@/shared/lib/animations';
 import type { styles } from '../ui/menu.styles';
 import type { VariantProps } from 'tailwind-variants';
 import type { RefObject } from 'react';
@@ -23,7 +22,7 @@ export type MenuHeaderProps = {
 };
 
 export type MenuListProps = {
-    items: MenuItem[];
+    items?: MenuItem[];
     level?: number;
 };
 
@@ -48,7 +47,7 @@ export type UseMenu = {
     hasLevel: (level: number) => boolean;
     closeByLevel: (level: number) => void;
     backToRoot: () => void;
-    animationList: (level: number) => AnimationConfig | undefined;
+    animationList: (level: number) => 'leftToRight' | 'accordion' | undefined;
     closeMenu: () => void;
 };
 

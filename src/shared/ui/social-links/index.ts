@@ -1,1 +1,1 @@
-export { SocialLinks } from './ui/Social-links';
+export { SocialLinks } from './Social-links';

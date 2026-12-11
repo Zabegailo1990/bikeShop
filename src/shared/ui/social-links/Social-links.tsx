@@ -1,7 +1,7 @@
 import { styles } from './social-links.styles';
 import { SOCIALS } from '@/shared/config/socials';
 import { Icon } from '@/shared/ui/icon';
-import type { SocialLinksProps } from '../social.types';
+import type { SocialLinksProps } from './social.types';
 
 export const SocialLinks = ({ className }: SocialLinksProps) => {
     const tw = styles();

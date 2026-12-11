@@ -1,5 +1,5 @@
 import { styles } from './styles';
-import { PromoSlider } from '@/widgets/promo-slider';
+import { BannerSlider } from '@/widgets/banner-slider';
 import { Container } from '@/shared/ui/container';
 
 export const Home = () => {
@@ -8,7 +8,7 @@ export const Home = () => {
     return (
         <div className={tw.base()}>
             <Container>
-                <PromoSlider />
+                <BannerSlider />
             </Container>
         </div>
     );

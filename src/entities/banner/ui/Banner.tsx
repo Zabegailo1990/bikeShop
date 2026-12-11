@@ -1,5 +1,5 @@
-import { styles } from './styles';
-import type { BannerProps } from './types';
+import { styles } from './banner.styles';
+import type { BannerProps } from '../model/banner.types';
 import { Button } from '@/shared/ui/button';
 import { Icon } from '@/shared/ui/icon';
 

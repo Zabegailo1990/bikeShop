@@ -1,10 +1,10 @@
-import { styles } from './styles';
+import { styles } from './banner-slider.styles.ts';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { configSlider } from '../model/config';
-import { Banner } from './banner/Banner';
-import { BannerItems } from '../model/bannerItems';
+import { configSlider } from '../config/config.ts';
+import { Banner } from '../../../entities/banner/index.ts';
+import { BannerItems } from '../model/bannerItems.ts';
 
-export const PromoSlider = () => {
+export const BannerSlider = () => {
     const tw = styles();
     return (
         <div className={tw.base()}>

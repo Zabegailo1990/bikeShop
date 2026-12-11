@@ -1,6 +1,6 @@
-import { styles } from '../ui/icon.styles';
+import { styles } from './icon.styles';
 import type { VariantProps } from 'tailwind-variants';
-import { icons } from './icon.map';
+import { icons } from './config';
 
 type IconStylesProps = VariantProps<typeof styles>;
 

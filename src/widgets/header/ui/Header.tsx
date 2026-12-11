@@ -3,7 +3,6 @@ import type { HeaderProps } from '../model/header.types';
 import { Container } from '@/shared/ui/container';
 import { Icon } from '@/shared/ui/icon';
 import { Logo } from '@/shared/ui/logo';
-import { DesktopSearch } from '@/features/search';
 
 export const Header = ({ onOpen }: HeaderProps) => {
     const tw = styles();
@@ -23,7 +22,6 @@ export const Header = ({ onOpen }: HeaderProps) => {
                         />
                     </button>
                     <Logo className={tw.logo()} />
-                    <DesktopSearch />
                 </div>
             </Container>
         </div>

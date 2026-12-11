@@ -1,5 +1,5 @@
 import { styles } from './logo.styles';
-import type { LogoProps } from '../model/logo.types';
+import type { LogoProps } from './logo.types';
 import { Link } from 'react-router-dom';
 
 export const Logo = ({ className }: LogoProps) => {

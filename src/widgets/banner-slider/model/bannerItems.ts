@@ -1,4 +1,4 @@
-import type { BannerItem } from '../ui/banner/types';
+import type { BannerItem } from '../../../entities/banner/model/banner.types';
 import { v4 as uuid } from 'uuid';
 import BannerImg from '@/shared/assets/images/promo_pc.jpg';
 

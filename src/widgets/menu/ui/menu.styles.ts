@@ -4,7 +4,8 @@ export const styles = tv({
     slots: {
         base: `font-montserrat z-10 h-full w-[300px] bg-[#fff] shadow-[2px_0_8px_rgba(0,0,0,0.25)]`,
 
-        wrapperList: `relative overflow-hidden`,
+        inner: `relative`,
+        motionBox: ``,
         list: ``,
 
         overlay: `absolute inset-0 z-2 bg-black/40`,
@@ -24,18 +25,20 @@ export const styles = tv({
     variants: {
         level: {
             1: {
-                wrapperList: `z-1 h-full bg-[#fff]`,
+                inner: `z-1 h-full bg-[#fff]`,
+                motionBox: `absolute top-0 left-0 z-30 h-full w-[298px]`,
             },
 
             2: {
-                wrapperList: `absolute inset-0 z-3 h-full w-[298px] bg-[#fff]`,
+                inner: `h-full w-[298px] bg-[#fff]`,
             },
 
             3: {
-                wrapperList: `bg-[#f7f7f7]`,
+                inner: `bg-[#f7f7f7]`,
                 itemButton: `pl-[40px] text-[#8f8f8f]`,
             },
         },
+
         isActive: {
             true: {
                 itemIcon: `rotate-90`,

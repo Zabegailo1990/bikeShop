@@ -1,7 +1,5 @@
 import { useState } from 'react';
 import type { MenuItem, MenuOpenItems, UseMenu } from './menu.types';
-import { accordion, leftToRight } from '@/shared/lib/animations';
-import type { AnimationConfig } from '@/shared/lib/animations';
 
 export function useMenu(): UseMenu {
     const [openItems, setOpenItems] = useState<MenuOpenItems[]>([]);
@@ -39,10 +37,9 @@ export function useMenu(): UseMenu {
         setOpenItems([]);
     };
 
-    const animationList = (level: number): AnimationConfig | undefined => {
-        if (level === 2) return leftToRight;
-        if (level === 3) return accordion;
-        return undefined;
+    const animationList = (level: number): 'leftToRight' | 'accordion' | undefined => {
+        if (level === 1) return 'leftToRight';
+        if (level === 2) return 'accordion';
     };
 
     const toggleItem = (item: MenuItem, level: number): void => {

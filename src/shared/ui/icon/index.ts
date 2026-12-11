@@ -1,2 +1,2 @@
-export { Icon } from './ui/Icon';
-export type { IconNames } from './model/icon.types';
+export { Icon } from './Icon';
+export type { IconNames } from './types';

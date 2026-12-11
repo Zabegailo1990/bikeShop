@@ -7,11 +7,13 @@ export const accordion: AnimationConfig = {
     },
     animate: {
         height: 'auto',
+        overflow: 'hidden',
     },
     exit: {
         height: 0,
+        overflow: 'hidden',
     },
     transition: {
         duration: 0.3,
     },
-} as const;
+};

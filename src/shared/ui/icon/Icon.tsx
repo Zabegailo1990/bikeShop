@@ -1,6 +1,6 @@
 import { styles } from './icon.styles';
-import type { IconProps } from '../model/icon.types';
-import { icons } from '../model/icon.map';
+import type { IconProps } from './types';
+import { icons } from './config';
 
 export const Icon = ({ className, name, color }: IconProps) => {
     const tw = styles({ color });
