@@ -1,10 +1,10 @@
-import { styles } from './header.styles';
-import type { HeaderProps } from '../model/header.types';
+import { styles } from './styles';
+import type { HeaderProps } from '../model/types';
 import { Container } from '@/shared/ui/container';
 import { Icon } from '@/shared/ui/icon';
 import { Logo } from '@/shared/ui/logo';
 
-export const Header = ({ onOpen }: HeaderProps) => {
+export const Header = ({ onOpen, megaMenuSlot }: HeaderProps) => {
     const tw = styles();
 
     return (
@@ -21,7 +21,10 @@ export const Header = ({ onOpen }: HeaderProps) => {
                             name="menu"
                         />
                     </button>
-                    <Logo className={tw.logo()} />
+                    <div className={tw.row()}>
+                        <Logo className={tw.logo()} />
+                        {megaMenuSlot}
+                    </div>
                 </div>
             </Container>
         </div>

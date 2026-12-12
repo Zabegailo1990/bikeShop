@@ -1,5 +1,5 @@
-import type { ContainerProps } from './container.types';
-import { styles } from './container.styles';
+import type { ContainerProps } from './types';
+import { styles } from './styles';
 
 export const Container = ({ children, className }: ContainerProps) => {
     const tw = styles();

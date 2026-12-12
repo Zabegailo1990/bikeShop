@@ -1,4 +1,4 @@
-import { styles } from './wishlistButton.styles';
+import { styles } from './styles';
 import type { WishlistButtonProps } from './types';
 import { Link } from 'react-router-dom';
 import { Icon } from '@/shared/ui/icon';

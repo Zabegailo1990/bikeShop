@@ -1,5 +1,5 @@
-import { styles } from './select.styles';
-import type { SelectListProps } from './select.types';
+import { styles } from './styles';
+import type { SelectListProps } from './types';
 import { SelectOption } from './SelectOption';
 
 export const SelectList = ({ options, onValueOption, highlightedIndex }: SelectListProps) => {

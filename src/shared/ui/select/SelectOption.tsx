@@ -1,5 +1,5 @@
-import { styles } from './select.styles';
-import type { SelectOptionProps } from './select.types';
+import { styles } from './styles';
+import type { SelectOptionProps } from './types';
 import { Icon } from '@/shared/ui/icon';
 
 export const SelectOption = ({ option, highlightedIndex, index, onValueOption }: SelectOptionProps) => {

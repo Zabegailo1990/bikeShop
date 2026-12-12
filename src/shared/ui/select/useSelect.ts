@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react';
-import type { Option } from './select.types';
-import type { UseSelect } from './select.types';
+import type { Option } from './types';
+import type { UseSelect } from './types';
 import { useClickOutside } from '@/shared/lib/hooks/useClickOutside';
 
 export const useSelect = ({ options }: UseSelect) => {

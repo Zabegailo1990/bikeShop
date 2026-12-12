@@ -1,10 +1,9 @@
 import { createPortal } from 'react-dom';
-import { AnimatePresence, motion } from 'framer-motion';
-import { fade } from '../../lib/animations/fade';
-import { styles } from './select.styles';
+import { MotionBox } from '@/shared/ui/motion-box';
+import { styles } from './styles';
 import { SelectTrigger } from './SelectTrigger';
 import { SelectList } from './SelectList';
-import type { SelectProps } from './select.types';
+import type { SelectProps } from './types';
 import { useSelect } from './useSelect';
 
 export const Select = ({ options, className }: SelectProps) => {
@@ -25,27 +24,24 @@ export const Select = ({ options, className }: SelectProps) => {
             />
 
             {createPortal(
-                <AnimatePresence>
-                    {isOpen && (
-                        <motion.div
-                            {...fade}
-                            className={tw.wrapperList()}
-                            style={{
-                                top: coords.top + 8,
-                                left: coords.left,
-                            }}
-                        >
-                            <SelectList
-                                highlightedIndex={highlightedIndex}
-                                options={options}
-                                onValueOption={selectOption}
-                                coords={coords}
-                                selected={selected}
-                            />
-                        </motion.div>
-                    )}
-                </AnimatePresence>,
-                document.body,
+                <MotionBox
+                    className={tw.wrapperList()}
+                    isVisible={isOpen}
+                    animation="fade"
+                    style={{
+                        top: coords.top + 8,
+                        left: coords.left,
+                    }}
+                >
+                    <SelectList
+                        highlightedIndex={highlightedIndex}
+                        options={options}
+                        onValueOption={selectOption}
+                        coords={coords}
+                        selected={selected}
+                    />
+                </MotionBox>,
+                document.body
             )}
         </div>
     );

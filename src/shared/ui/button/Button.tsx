@@ -1,6 +1,6 @@
-import { styles } from './button.styles';
+import { styles } from './styles';
 import { Link } from 'react-router-dom';
-import type { ButtonProps } from './button.types';
+import type { ButtonProps } from './types';
 
 export const Button = ({ to, children, theme, disabled, className, size }: ButtonProps) => {
     const tw = styles({ theme, disabled, size });

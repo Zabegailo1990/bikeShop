@@ -1,5 +1,5 @@
 import type React from 'react';
-import { styles } from './button.styles';
+import { styles } from './styles';
 import type { VariantProps } from 'tailwind-variants';
 
 type ButtonStylesProps = VariantProps<typeof styles>;

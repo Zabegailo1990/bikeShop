@@ -1,9 +1,9 @@
-import { styles } from './preHeader.styles';
+import { styles } from './styles';
 import { Container } from '@/shared/ui/container';
 import { SocialLinks } from '@/shared/ui/social-links';
 import { Select } from '@/shared/ui/select';
-import { Navigation } from '@/widgets/pre-header/ui/navigation';
-import { NAVIGATION_ITEMS } from '../model/config';
+import { Navigation } from './navigation/Navigation.tsx';
+import { NAVIGATION_ITEMS } from './navigation/config';
 import { SELECT_LANGUAGES } from '@/shared/config/selectLanguages';
 import { WishlistButton } from './wishlist-button/WishlistButton';
 

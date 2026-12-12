@@ -1,5 +1,5 @@
-import type { MenuItemProps, MenuStylesProps } from '@/widgets/menu/model/menu.types';
-import { styles } from './menu.styles';
+import type { MenuItemProps, MenuStylesProps } from '@/widgets/menu/model/types';
+import { styles } from './styles';
 import { Icon } from '@/shared/ui/icon';
 import { Link } from 'react-router-dom';
 import { useMenuContext } from '../model/menu.context';

@@ -1,4 +1,4 @@
-import type { styles } from '../ui/menu.styles';
+import type { styles } from '../ui/styles';
 import type { VariantProps } from 'tailwind-variants';
 import type { RefObject } from 'react';
 

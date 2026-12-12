@@ -1,4 +1,4 @@
-import { styles } from './icon.styles';
+import { styles } from './styles';
 import type { IconProps } from './types';
 import { icons } from './config';
 

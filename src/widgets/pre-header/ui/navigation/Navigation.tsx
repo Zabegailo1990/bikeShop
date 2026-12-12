@@ -1,4 +1,4 @@
-import { styles } from './navigation.styles';
+import { styles } from './styles';
 import { Link } from 'react-router-dom';
 import type { NavigationProps } from './types';
 

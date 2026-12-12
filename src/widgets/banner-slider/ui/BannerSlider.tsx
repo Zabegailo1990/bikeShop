@@ -1,4 +1,4 @@
-import { styles } from './banner-slider.styles.ts';
+import { styles } from './styles.ts';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { configSlider } from '../config/config.ts';
 import { Banner } from '../../../entities/banner/index.ts';

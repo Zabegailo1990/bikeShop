@@ -1,4 +1,4 @@
-import { styles } from './menu.styles';
+import { styles } from './styles';
 
 export const MenuOverlay = () => {
     const tw = styles();

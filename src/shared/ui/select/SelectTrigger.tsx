@@ -1,5 +1,5 @@
-import { styles } from './select.styles';
-import type { SelectTriggerProps } from './select.types';
+import { styles } from './styles';
+import type { SelectTriggerProps } from './types';
 import { Icon } from '@/shared/ui/icon';
 
 export const SelectTrigger = ({ option, onClick, handleKeyDown, isOpen }: SelectTriggerProps) => {

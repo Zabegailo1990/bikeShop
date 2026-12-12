@@ -1,4 +1,4 @@
-import type { NavigationItem } from '../ui/navigation/types';
+import type { NavigationItem } from './types';
 
 export const NAVIGATION_ITEMS: NavigationItem[] = [
     {

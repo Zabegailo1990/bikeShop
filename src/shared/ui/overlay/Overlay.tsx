@@ -1,4 +1,4 @@
-import { styles } from './overlay.styles';
+import { styles } from './styles';
 import { useEffect, useState } from 'react';
 
 const tw = styles();

@@ -1,5 +1,5 @@
-import type { MenuListProps, MenuStylesProps } from '@/widgets/menu/model/menu.types';
-import { styles } from './menu.styles';
+import type { MenuListProps, MenuStylesProps } from '@/widgets/menu/model/types';
+import { styles } from './styles';
 import { MenuHeader } from './MenuHeader';
 import { MenuOverlay } from './MenuOverlay';
 import { MenuItem } from './MenuItem';

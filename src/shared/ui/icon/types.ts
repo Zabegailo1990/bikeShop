@@ -1,4 +1,4 @@
-import { styles } from './icon.styles';
+import { styles } from './styles';
 import type { VariantProps } from 'tailwind-variants';
 import { icons } from './config';
 

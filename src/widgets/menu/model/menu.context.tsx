@@ -1,6 +1,6 @@
 import { createContext, useContext } from 'react';
-import type { MenuProviderProps } from './menu.types';
-import type { UseMenu } from './menu.types';
+import type { MenuProviderProps } from './types';
+import type { UseMenu } from './types';
 import { useMenu } from './useMenu';
 
 export const MenuContext = createContext<UseMenu | null>(null);

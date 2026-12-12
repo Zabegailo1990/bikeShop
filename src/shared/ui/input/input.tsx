@@ -1,4 +1,4 @@
-import type { InputProps } from './input.types';
+import type { InputProps } from './types';
 
 export const Input = ({ value, onValueChange, placeholder, className }: InputProps) => {
     return (

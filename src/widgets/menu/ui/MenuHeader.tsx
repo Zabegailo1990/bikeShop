@@ -1,5 +1,5 @@
-import { styles } from './menu.styles';
-import type { MenuHeaderProps } from '../model/menu.types';
+import { styles } from './styles';
+import type { MenuHeaderProps } from '../model/types';
 import { useMenuContext } from '../model/menu.context';
 import { Icon } from '@/shared/ui/icon';
 import { MobileSearch } from '@/features/search';
