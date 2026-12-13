@@ -31,13 +31,13 @@ export const MegaMenu = () => {
                             name="arrow-down"
                         />
                     )}
-                    {item.label === 'demos' && (
+                    {item.label === 'demos' && item.columns && (
                         <MotionBox
-                            className={tw.mainDropdown()}
+                            className={tw.mainDropdownMotion()}
                             isVisible={item.id === activeId}
                             animation="fade"
                         >
-                            <MegaMenuDropdownMain />
+                            <MegaMenuDropdownMain columns={item.columns} />
                         </MotionBox>
                     )}
                     {item.label !== 'demos' && item?.columns && (

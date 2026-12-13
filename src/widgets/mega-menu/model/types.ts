@@ -4,6 +4,17 @@ export interface MegaMenuItem {
     to?: string;
 }
 
-export interface MegaMenuDropdownMainProps extends MegaMenuItem {
+interface MegaMenuDropdownMainGroup {
+    id: string;
     title: string;
+    items: MegaMenuItem[];
+}
+
+interface MegaMenuDropdownMainColumn {
+    id: string;
+    group: MegaMenuDropdownMainGroup[];
+}
+
+export interface MegaMenuDropdownMainProps {
+    columns: MegaMenuDropdownMainColumn[];
 }

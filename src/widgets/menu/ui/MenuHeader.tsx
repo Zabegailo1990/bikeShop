@@ -1,19 +1,18 @@
 import { styles } from './styles';
 import type { MenuHeaderProps } from '../model/types';
 import { useMenuContext } from '../model/menu.context';
-import { Icon } from '@/shared/ui/icon';
 import { MobileSearch } from '@/features/search';
+import { Icon, type IconNames } from '@/shared/ui/icon';
 
 export const MenuHeader = ({ level }: MenuHeaderProps) => {
     const tw = styles();
     const { title, backToRoot, closeMenu } = useMenuContext();
     const isFirstLevel: boolean = level === 1;
-    const isSecondLevel: boolean = level === 2;
-    const showTitle: string = isSecondLevel ? title : 'menu';
+    const showTitle: string = isFirstLevel ? 'menu' : title;
+    const iconName: IconNames = isFirstLevel ? 'close' : 'arrow-left';
 
     const handleClick = () => {
-        if (isFirstLevel) closeMenu();
-        if (isSecondLevel) backToRoot();
+        isFirstLevel ? closeMenu() : backToRoot();
     };
 
     return (
@@ -24,20 +23,11 @@ export const MenuHeader = ({ level }: MenuHeaderProps) => {
                     onClick={handleClick}
                     className={tw.headerButton()}
                 >
-                    {isFirstLevel && (
-                        <Icon
-                            className={tw.headerIcon()}
-                            name="close"
-                            color="red"
-                        />
-                    )}
-                    {isSecondLevel && (
-                        <Icon
-                            className={tw.headerIcon()}
-                            name="arrow-left"
-                            color="red"
-                        />
-                    )}
+                    <Icon
+                        className={tw.headerIcon()}
+                        name={iconName}
+                        color="red"
+                    />
                 </button>
                 <h2 className={tw.headerTitle()}>{showTitle}</h2>
             </div>

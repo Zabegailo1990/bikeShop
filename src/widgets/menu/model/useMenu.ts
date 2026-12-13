@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { MenuItem, MenuOpenItems, UseMenu } from './types';
+import type { MenuItem, MenuOpenItems, UseMenu } from './menu.types';
 
 export function useMenu(): UseMenu {
     const [openItems, setOpenItems] = useState<MenuOpenItems[]>([]);
