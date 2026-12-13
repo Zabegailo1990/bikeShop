@@ -1,7 +1,21 @@
 import { Link } from 'react-router-dom';
 import type { ButtonSmartProps } from './types';
 
-export const ButtonSmart = ({ to, href, children, className, type = 'button', disabled, onClick, target = '_blank', rel = 'noopener noreferrer', replace, state, ...ariaProps }: ButtonSmartProps) => {
+export const ButtonSmart = ({
+    //prettier-ignore
+    to,
+    href,
+    children,
+    className,
+    type = 'button',
+    disabled,
+    onClick,
+    target = '_blank',
+    rel = 'noopener noreferrer',
+    replace,
+    state,
+    ...ariaProps
+}: ButtonSmartProps) => {
     if (to && !disabled) {
         return (
             <Link

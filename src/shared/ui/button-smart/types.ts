@@ -1,4 +1,4 @@
-import type { AnchorHTMLAttributes, ButtonHTMLAttributes } from 'react';
+import type { AnchorHTMLAttributes } from 'react';
 import type { LinkProps } from 'react-router-dom';
 
 export interface ButtonSmartProps {
