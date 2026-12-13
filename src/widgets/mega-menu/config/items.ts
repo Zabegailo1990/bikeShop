@@ -1,10 +1,9 @@
-import type { MainNavItem } from '../model/types';
 import { v4 as uuidv4 } from 'uuid';
 
-export const MAIN_NAVIGATION: MainNavItem[] = [
+export const MAIN_NAVIGATION = [
     {
         id: uuidv4(),
-        label: 'DEMOS',
+        label: 'demos',
         columns: [
             {
                 id: uuidv4(),
@@ -114,26 +113,26 @@ export const MAIN_NAVIGATION: MainNavItem[] = [
     },
     {
         id: uuidv4(),
-        label: 'FEATURES',
+        label: 'features',
         to: '/features', // Без columns — рендерится как обычная ссылка без стрелочки
     },
     {
         id: uuidv4(),
-        label: 'SHOP',
+        label: 'shop',
         columns: [
             // Колонки для раздела SHOP
         ],
     },
     {
         id: uuidv4(),
-        label: 'PAGES',
+        label: 'pages',
         columns: [
             // Колонки для раздела PAGES
         ],
     },
     {
         id: uuidv4(),
-        label: 'UI KIT',
+        label: 'ui kit',
         columns: [
             // Колонки для раздела UI KIT
         ],

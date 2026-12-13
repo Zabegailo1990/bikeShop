@@ -1,22 +1,18 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes } from 'react';
 import type { LinkProps } from 'react-router-dom';
 
-interface AsRouterLink extends LinkProps {
-    to: string;
-    href?: never;
-    type?: never;
-}
-
-interface AsExternalLink extends AnchorHTMLAttributes<HTMLAnchorElement> {
-    href: string;
-    to?: never;
-    type?: never;
-}
-
-interface AsButton extends ButtonHTMLAttributes<HTMLButtonElement> {
-    to?: never;
-    href?: never;
+export interface ButtonSmartProps {
+    children?: React.ReactNode;
+    className?: string;
+    to?: string;
+    href?: string;
     type?: 'button' | 'submit' | 'reset';
+    disabled?: boolean;
+    onClick?: React.MouseEventHandler<HTMLElement>;
+    target?: AnchorHTMLAttributes<HTMLAnchorElement>['target'];
+    rel?: AnchorHTMLAttributes<HTMLAnchorElement>['rel'];
+    replace?: LinkProps['replace'];
+    state?: LinkProps['state'];
+    'aria-label'?: string;
+    'aria-expanded'?: boolean;
 }
-
-export type ButtonSmartProps = AsRouterLink | AsExternalLink | AsButton;

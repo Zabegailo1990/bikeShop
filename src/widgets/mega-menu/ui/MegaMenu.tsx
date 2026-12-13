@@ -1,21 +1,52 @@
 import { styles } from './styles';
+import { useState } from 'react';
 import { ButtonSmart } from '@/shared/ui/button-smart';
 import { Icon } from '@/shared/ui/icon';
-
-const tw = styles();
+import { MAIN_NAVIGATION } from '../config/items';
+import { MegaMenuDropdownMain } from './MegaMenuDropdownMain';
+import { MegaMenuDropdownSimple } from './MegaMenuDropdownSimple';
+import { MotionBox } from '@/shared/ui/motion-box';
 
 export const MegaMenu = () => {
+    const [activeId, setActiveId] = useState<string>('');
+    const tw = styles();
     return (
         <ul className={tw.base()}>
-            <li className={tw.item()}>
-                <ButtonSmart className={tw.button()} type="button">
-                    demos
-                </ButtonSmart>
-                <Icon
-                    className={tw.icon()}
-                    name="arrow-down"
-                />
-            </li>
+            {MAIN_NAVIGATION.map((item) => (
+                <li
+                    key={item.id}
+                    className={tw.item()}
+                    onMouseEnter={() => setActiveId(item.id)}
+                    onMouseLeave={() => setActiveId('')}
+                >
+                    <ButtonSmart
+                        className={tw.button()}
+                        type="button"
+                    >
+                        {item.label}
+                    </ButtonSmart>
+                    {item?.columns && item?.columns.length > 0 && (
+                        <Icon
+                            className={tw.icon()}
+                            name="arrow-down"
+                        />
+                    )}
+                    {item.label === 'demos' && (
+                        <MotionBox
+                            className={tw.mainDropdown()}
+                            isVisible={item.id === activeId}
+                            animation="fade"
+                        >
+                            <MegaMenuDropdownMain />
+                        </MotionBox>
+                    )}
+                    {item.label !== 'demos' && item?.columns && (
+                        <MotionBox isVisible={item.id === activeId}>
+                            <MegaMenuDropdownSimple />
+                        </MotionBox>
+                    )}
+                </li>
+            ))}
         </ul>
     );
 };

@@ -1,25 +1,31 @@
 import { Link } from 'react-router-dom';
 import type { ButtonSmartProps } from './types';
 
-export const ButtonSmart = ({ children, className, ...props }: ButtonSmartProps) => {
-    if ('to' in props && props.to !== undefined) {
+export const ButtonSmart = ({ to, href, children, className, type = 'button', disabled, onClick, target = '_blank', rel = 'noopener noreferrer', replace, state, ...ariaProps }: ButtonSmartProps) => {
+    if (to && !disabled) {
         return (
             <Link
+                to={to}
+                replace={replace}
+                state={state}
                 className={className}
-                {...props}
+                onClick={onClick}
+                {...ariaProps}
             >
                 {children}
             </Link>
         );
     }
 
-    if ('href' in props && props.href !== undefined) {
+    if (href && !disabled) {
         return (
             <a
+                href={href}
+                target={target}
+                rel={rel}
                 className={className}
-                target="_blank"
-                rel="noopener noreferrer"
-                {...props}
+                onClick={onClick}
+                {...ariaProps}
             >
                 {children}
             </a>
@@ -28,9 +34,11 @@ export const ButtonSmart = ({ children, className, ...props }: ButtonSmartProps)
 
     return (
         <button
-            type="button"
+            type={type}
+            disabled={disabled}
             className={className}
-            {...props}
+            onClick={onClick}
+            {...ariaProps}
         >
             {children}
         </button>
