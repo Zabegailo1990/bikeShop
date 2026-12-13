@@ -1,4 +1,4 @@
-import type { MenuItemProps, MenuStylesProps } from '@/widgets/menu/model/types';
+import type { MenuItemProps, MenuStylesProps } from '../model/types';
 import { styles } from './styles';
 import { Icon } from '@/shared/ui/icon';
 import { ButtonSmart } from '@/shared/ui/button-smart';
