@@ -8,6 +8,7 @@ import { useClickOutside } from '@/shared/lib/hooks/useClickOutside';
 import { Overlay } from '@/shared/ui/overlay';
 import { MotionBox } from '@/shared/ui/motion-box';
 import { MegaMenu } from '@/widgets/mega-menu/ui/MegaMenu';
+import { MenuBase } from '@/widgets/menu-base';
 
 export const MainLayout = () => {
     const tw = styles();
@@ -23,7 +24,7 @@ export const MainLayout = () => {
             <PreHeader />
             <Header
                 onOpen={openMenu}
-                megaMenuSlot={<MegaMenu />}
+                megaMenuSlot={<MenuBase />}
             />
             <MotionBox
                 className={tw.menu()}

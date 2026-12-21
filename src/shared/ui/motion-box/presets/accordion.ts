@@ -1,6 +1,6 @@
-import type { AnimationConfig } from './types';
+import type { AnimationType } from '../types';
 
-export const accordion: AnimationConfig = {
+export const accordion: AnimationType = {
     initial: {
         height: 0,
         overflow: 'hidden',

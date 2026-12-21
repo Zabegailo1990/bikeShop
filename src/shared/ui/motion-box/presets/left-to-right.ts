@@ -1,6 +1,6 @@
-import type { AnimationConfig } from './types';
+import type { AnimationType } from '../types';
 
-export const leftToRight: AnimationConfig = {
+export const leftToRight: AnimationType = {
     initial: {
         x: '-100%',
     },

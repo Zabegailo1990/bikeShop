@@ -1,43 +1,21 @@
-import type { IconNames } from '@/shared/ui/icon';
-import type { KeyboardEvent } from 'react';
+import type { IconNames } from '../icon';
+import type { styles } from './styles';
+import type { VariantProps } from 'tailwind-variants';
 
-export interface Option {
+type SelectStylesProps = VariantProps<typeof styles>;
+type SelectStylesSlots = keyof typeof styles.slots;
+type SelectClassNames = Partial<Record<SelectStylesSlots, string>>;
+
+export interface SelectOption {
+    label: string;
     value: string;
-    title: string;
-    iconName?: IconNames;
-    iconSize?: string;
+    icon?: IconNames;
 }
 
 export interface SelectProps {
-    className?: string;
-    options: readonly Option[];
-}
-
-export interface SelectTriggerProps {
-    option: Option | null;
-    isOpen: boolean;
-    handleKeyDown: (e: KeyboardEvent<HTMLButtonElement>) => void;
-    onClick?: () => void;
-}
-
-export interface SelectListProps {
-    options: readonly Option[];
-    highlightedIndex: number;
-    selected: Option | null;
-    coords: {
-        top: number;
-        left: number;
-    };
-    onValueOption: (option: Option) => void;
-}
-
-export interface SelectOptionProps {
-    option: Option;
-    highlightedIndex: number;
-    index: number;
-    onValueOption: (option: Option) => void;
-}
-
-export interface UseSelect {
-    options: readonly Option[];
+    options: SelectOption[];
+    unstyled?: SelectStylesProps['unstyled'];
+    valueDefault?: string;
+    classNames?: SelectClassNames;
+    placeholder?: string;
 }

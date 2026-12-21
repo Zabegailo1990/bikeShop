@@ -1,15 +1,15 @@
 import { styles } from './styles';
-import { BannerSlider } from '@/widgets/banner-slider';
-import { Container } from '@/shared/ui/container';
+// import { BannerSlider } from '@/widgets/banner-slider';
+// import { Container } from '@/shared/ui/container';
 
 export const Home = () => {
     const tw = styles();
 
     return (
         <div className={tw.base()}>
-            <Container>
+            {/* <Container>
                 <BannerSlider />
-            </Container>
+            </Container> */}
         </div>
     );
 };

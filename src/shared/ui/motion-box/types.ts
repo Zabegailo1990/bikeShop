@@ -9,4 +9,5 @@ export interface MotionBoxProps {
     isVisible?: boolean;
     style?: MotionStyle;
     animation?: keyof typeof animations;
+    onExitComplete?: () => void;
 }

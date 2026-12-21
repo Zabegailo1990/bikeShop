@@ -1,11 +1,10 @@
 import { styles } from './styles';
 import { Container } from '@/shared/ui/container';
 import { SocialLinks } from '@/shared/ui/social-links';
-import { Select } from '@/shared/ui/select';
 import { Navigation } from './navigation/Navigation.tsx';
 import { NAVIGATION_ITEMS } from './navigation/config';
-import { SELECT_LANGUAGES } from '@/shared/config/selectLanguages';
 import { WishlistButton } from './wishlist-button/WishlistButton';
+import { SelectLang } from '@/features/select-lang';
 
 export const PreHeader = () => {
     const tw = styles();
@@ -19,7 +18,7 @@ export const PreHeader = () => {
                         <Navigation items={NAVIGATION_ITEMS} />
                     </div>
                     <div className={tw.rowRight()}>
-                        <Select options={SELECT_LANGUAGES} />
+                        <SelectLang />
                         <WishlistButton />
                     </div>
                     <SocialLinks />

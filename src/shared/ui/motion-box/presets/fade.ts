@@ -1,6 +1,6 @@
-import type { AnimationConfig } from './types';
+import type { AnimationType } from '../types';
 
-export const fade: AnimationConfig = {
+export const fade: AnimationType = {
     initial: {
         opacity: 0,
     },
@@ -11,6 +11,6 @@ export const fade: AnimationConfig = {
         opacity: 0,
     },
     transition: {
-        duration: 0.3,
+        duration: 1,
     },
 };

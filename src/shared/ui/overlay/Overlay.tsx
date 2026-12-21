@@ -1,9 +1,7 @@
 import { styles } from './styles';
-import { useEffect, useState } from 'react';
-
-const tw = styles();
-
 
 export const Overlay = () => {
+    const tw = styles();
+
     return <div className={tw.base()} />;
 };
