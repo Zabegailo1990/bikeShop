@@ -11,7 +11,7 @@ export const styles = tv({
         mainDropdown: `rounded-[5px] h-[468px] w-[940px] bg-white p-[20px] shadow-lg`,
         mainDropdownInner: `flex gap-x-[34px]`,
         mainDropdownColumn: ``,
-        mainDropdownGroup: `not-last:mb-[30px]`,
+        mainDropdownGroup: `not-last:mb-[30px] font-open-sans`,
         mainDropdownTitle: `font-montserrat mb-[8px] text-[12px] font-medium text-[#1e1e1e]`,
         mainDropdownList: ``,
         mainDropdownItem: `text-[11px] not-last:mb-[8px]`,

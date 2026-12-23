@@ -4,11 +4,16 @@ export const MENU_BASE_ITEMS = [
     {
         id: uuid(),
         title: 'demos',
-        to: '/'
+        to: '/',
     },
     {
         id: uuid(),
         title: 'features',
+        to: '/',
+    },
+    {
+        id: uuid(),
+        title: 'shop',
         children: [
             {
                 id: uuid(),
@@ -40,11 +45,19 @@ export const MENU_BASE_ITEMS = [
             },
             {
                 id: uuid(),
-                title: 'The Terminator 2: Judgment Day',
+                title: 'The Terminator 2: ',
                 children: [
                     { id: uuid(), title: 'Judgment Day_1', to: '#' },
                     { id: uuid(), title: 'Judgment Day_2', to: '#' },
-                    { id: uuid(), title: 'Judgment Day_3', to: '#' },
+                    {
+                        id: uuid(),
+                        title: 'Judgment Day_3',
+                        children: [
+                            { id: uuid(), title: 'Judgment Day_1', to: '#' },
+                            { id: uuid(), title: 'Judgment Day_2', to: '#' },
+                            { id: uuid(), title: 'Judgment Day_3', to: '#' },
+                        ],
+                    },
                 ],
             },
             {
@@ -77,5 +90,10 @@ export const MENU_BASE_ITEMS = [
             { id: uuid(), title: 'Contact', to: '/Contact' },
             { id: uuid(), title: 'FAQ', to: '/Faq' },
         ],
+    },
+    {
+        id: uuid(),
+        title: 'ui kit',
+        to: '/',
     },
 ];
