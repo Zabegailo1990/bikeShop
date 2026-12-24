@@ -1,7 +1,7 @@
 import { NavigationMenu } from '@base-ui/react/navigation-menu';
 import type { MenuBaseItemProps } from '../model/types';
 import { Icon } from '@/shared/ui/icon';
-import { MenuBaseRecursiveList } from './MenuBaseRecursiveList';
+import { MenuBaseNestedList } from './MenuBaseNestedList';
 import { Link } from 'react-router-dom';
 import { styles } from './styles';
 
@@ -38,7 +38,7 @@ export const MenuBaseItem = ({ className, item, nested }: MenuBaseItemProps) => 
                     </NavigationMenu.Icon>
                 </NavigationMenu.Trigger>
                 <NavigationMenu.Content className={tw.content()}>
-                    <MenuBaseRecursiveList
+                    <MenuBaseNestedList
                         items={item.children}
                         nested
                     />

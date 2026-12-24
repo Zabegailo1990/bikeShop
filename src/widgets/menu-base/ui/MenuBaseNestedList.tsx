@@ -1,9 +1,9 @@
+import type { MenuBaseNestedListProps } from '../model/types';
+import { styles } from './styles';
 import { NavigationMenu } from '@base-ui/react/navigation-menu';
 import { MenuBaseItem } from './MenuBaseItem';
-import type { MenuBaseRecursiveListProps } from '../model/types';
-import { styles } from './styles';
 
-export const MenuBaseRecursiveList = ({ items, nested }: MenuBaseRecursiveListProps) => {
+export const MenuBaseNestedList = ({ items, nested }: MenuBaseNestedListProps) => {
     const tw = styles({ nested });
 
     return (

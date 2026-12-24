@@ -7,7 +7,7 @@ interface MenuBaseChildren {
     children?: MenuBaseChildren[];
 }
 
-export interface MenuBaseRecursiveListProps {
+export interface MenuBaseNestedListProps {
     items: MenuBaseChildren[];
     nested?: boolean;
 }
