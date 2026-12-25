@@ -4,7 +4,6 @@ export const MENU_BASE_ITEMS = [
     {
         id: uuid(),
         title: 'demos',
-        to: '/',
     },
     {
         id: uuid(),

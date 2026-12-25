@@ -5,10 +5,11 @@ import { MenuBaseNestedList } from './MenuBaseNestedList';
 import { Link } from 'react-router-dom';
 import { styles } from './styles';
 
-export const MenuBaseItem = ({ className, item, nested }: MenuBaseItemProps) => {
+export const MenuBaseItem = ({ className, content, item, nested }: MenuBaseItemProps) => {
     const tw = styles({ nested });
+    const hasChildren = Boolean(item.children?.length);
 
-    if (item.to && !item.children?.length) {
+    if (item.to && !hasChildren && !content) {
         return (
             <NavigationMenu.Item className={className}>
                 <NavigationMenu.Link
@@ -25,9 +26,12 @@ export const MenuBaseItem = ({ className, item, nested }: MenuBaseItemProps) => 
         );
     }
 
-    if (item.children && item.children?.length) {
+    if (hasChildren || content) {
         return (
-            <NavigationMenu.Item className={className}>
+            <NavigationMenu.Item
+                className={className}
+                value={item.title}
+            >
                 <NavigationMenu.Trigger className={tw.trigger()}>
                     {item.title}
                     <NavigationMenu.Icon>
@@ -37,11 +41,14 @@ export const MenuBaseItem = ({ className, item, nested }: MenuBaseItemProps) => 
                         />
                     </NavigationMenu.Icon>
                 </NavigationMenu.Trigger>
+
                 <NavigationMenu.Content className={tw.content()}>
-                    <MenuBaseNestedList
-                        items={item.children}
-                        nested
-                    />
+                    {content || (
+                        <MenuBaseNestedList
+                            items={item.children!}
+                            nested
+                        />
+                    )}
                 </NavigationMenu.Content>
             </NavigationMenu.Item>
         );

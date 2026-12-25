@@ -4,7 +4,11 @@ import { tv } from 'tailwind-variants';
 const rootBaseUiStyles = `min-w-max`;
 
 //prettier-ignore
+const portalBaseUiStyles = `pointer-events-none absolute inset-0 overflow-x-clip`;
+
+//prettier-ignore
 const positionerBaseUiStyles = `
+    pointer-events-auto
     h-[var(--positioner-height)] 
     w-[var(--positioner-width)] 
     max-w-[var(--available-width)] 
@@ -57,7 +61,7 @@ const popupBaseUiStyles = `
 `;
 //prettier-ignore
 const contentBaseUiStyles = `
-    h-full w-[calc(100vw-40px)] min-[500px]:w-max min-[500px]:max-w-[400px]
+    w-max max-w-[calc(100vw-40px)]
     transition-[opacity,transform,translate] duration-[var(--duration)] ease-[var(--easing)]
     data-starting-style:opacity-0 data-ending-style:opacity-0
     data-starting-style:data-[activation-direction=left]:translate-x-[-50%]
@@ -113,6 +117,7 @@ export const styles = tv({
         item: ``,
         trigger: `flex w-full items-center justify-between transition-colors`,
         icon: `h-[8px] w-[8px] fill-[#bebebe]`,
+        portal: portalBaseUiStyles,
         positioner: positionerBaseUiStyles,
         popup: popupBaseUiStyles,
         viewport: viewportBaseUiStyles,
@@ -141,5 +146,19 @@ export const styles = tv({
 
     defaultVariants: {
         nested: false,
+    },
+});
+
+//Для MenuBaseMegaList
+export const megaListStyles = tv({
+    slots: {
+        base: `h-[468px] w-[940px] lg:w-[1170px]`,
+        inner: `flex gap-x-[34px] p-[20px]`,
+        column: ``,
+        group: `font-open-sans not-last:mb-[30px]`,
+        title: `font-montserrat mb-[8px] text-[12px] font-medium text-[#1e1e1e]`,
+        list: ``,
+        item: `text-[11px] not-last:mb-[8px]`,
+        button: `font-open-sans text-[#5c5c5c]`,
     },
 });

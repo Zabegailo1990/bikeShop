@@ -1,4 +1,6 @@
+import type { ReactNode, Ref } from 'react';
+
 export interface ContainerProps {
-    children: React.ReactNode;
+    children: ReactNode;
     className?: string;
 }

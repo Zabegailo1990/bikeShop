@@ -1,6 +1,7 @@
 import { NavigationMenu } from '@base-ui/react/navigation-menu';
 import { MenuBaseItem } from './MenuBaseItem';
-import { MENU_BASE_ITEMS } from '../config/menu-base';
+import { MENU_BASE_ITEMS } from '../config/nested-lists';
+import { MenuBaseMegaList } from './MenuBaseMegaList';
 import { styles } from './styles';
 
 export const MenuBase = () => {
@@ -14,11 +15,12 @@ export const MenuBase = () => {
                         className={tw.item()}
                         key={item.id}
                         item={item}
+                        content={item.title === 'demos' && <MenuBaseMegaList />}
                     />
                 ))}
             </NavigationMenu.List>
 
-            <NavigationMenu.Portal>
+            <NavigationMenu.Portal className={tw.portal()}>
                 <NavigationMenu.Positioner
                     className={tw.positioner()}
                     sideOffset={10}
