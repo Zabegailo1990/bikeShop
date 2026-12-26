@@ -22,7 +22,7 @@ export const MenuBaseNestedList = ({ items, nested }: MenuBaseNestedListProps) =
                 ))}
             </NavigationMenu.List>
 
-            <NavigationMenu.Portal>
+            <NavigationMenu.Portal className={tw.portal()}>
                 <NavigationMenu.Positioner
                     className={tw.positioner()}
                     sideOffset={-4}

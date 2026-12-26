@@ -3,7 +3,7 @@ import { tv } from 'tailwind-variants';
 export const styles = tv({
     slots: {
         base: `border-b border-[#eeeeee]`,
-        inner: `flex h-[74px] items-center justify-between`,
+        inner: `relative flex h-[74px] items-center justify-between`,
         button: `cursor-pointer md:hidden`,
         iconMenu: `h-[14px] w-[18px]`,
         row: `flex items-center`,

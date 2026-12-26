@@ -1,33 +1,34 @@
 import { v4 as uuidv4 } from 'uuid';
+import type { MegaMenuColumn } from '../model/types';
 
-export const MEGA_LIST = [
+export const MEGA_LIST: MegaMenuColumn[] = [
     {
         id: uuidv4(),
         group: [
             {
                 id: uuidv4(),
-                title: 'BEST SELLERS',
-                items: [
-                    { id: uuidv4(), label: 'Inception', to: '/products/inception' },
-                    { id: uuidv4(), label: 'The Hobbit', to: '/products/the-hobbit' },
-                    { id: uuidv4(), label: 'The Empire Strikes Back', to: '/products/empire-strikes-back' },
-                    { id: uuidv4(), label: 'The Dark Knight', to: '/products/the-dark-knight' },
-                    { id: uuidv4(), label: 'Terminator 2: Judgment Day', to: '/products/terminator-2' },
-                    { id: uuidv4(), label: 'Jurassic Park', to: '/products/jurassic-park' },
-                    { id: uuidv4(), label: 'X-Men: First Class', to: '/products/x-men-first-class' },
+                title: 'city bicycle',
+                children: [
+                    { id: uuidv4(), title: 'Inception', to: '/products/inception' },
+                    { id: uuidv4(), title: 'The Hobbit', to: '/products/the-hobbit' },
+                    { id: uuidv4(), title: 'The Empire Strikes Back', to: '/products/empire-strikes-back' },
+                    { id: uuidv4(), title: 'The Dark Knight', to: '/products/the-dark-knight' },
+                    { id: uuidv4(), title: 'Terminator 2: Judgment Day', to: '/products/terminator-2', badge: 'hot' },
+                    { id: uuidv4(), title: 'Jurassic Park', to: '/products/jurassic-park' },
+                    { id: uuidv4(), title: 'X-Men: First Class', to: '/products/x-men-first-class' },
                 ],
             },
             {
                 id: uuidv4(),
-                title: 'FICTION',
-                items: [
-                    { id: uuidv4(), label: 'The Departed', to: '/products/the-departed' },
-                    { id: uuidv4(), label: 'The Wolf of Wall Street', to: '/products/wolf-of-wall-street' },
-                    { id: uuidv4(), label: 'The Shawshank Redemption', to: '/products/shawshank-redemption' },
-                    { id: uuidv4(), label: 'Saving Private Ryan', to: '/products/saving-private-ryan' },
-                    { id: uuidv4(), label: 'The Dark Knight', to: '/products/the-dark-knight' },
-                    { id: uuidv4(), label: 'Terminator 2: Judgment Day', to: '/products/terminator-2' },
-                    { id: uuidv4(), label: 'Jurassic Park', to: '/products/jurassic-park' },
+                title: 'mountain bike',
+                children: [
+                    { id: uuidv4(), title: 'The Departed', to: '/products/the-departed' },
+                    { id: uuidv4(), title: 'The Wolf of Wall Street', to: '/products/wolf-of-wall-street', badge: 'new' },
+                    { id: uuidv4(), title: 'The Shawshank Redemption', to: '/products/shawshank-redemption' },
+                    { id: uuidv4(), title: 'Saving Private Ryan', to: '/products/saving-private-ryan' },
+                    { id: uuidv4(), title: 'The Dark Knight', to: '/products/the-dark-knight' },
+                    { id: uuidv4(), title: 'Terminator 2: Judgment Day', to: '/products/terminator-2', badge: 'sale' },
+                    { id: uuidv4(), title: 'Jurassic Park', to: '/products/jurassic-park' },
                 ],
             },
         ],
@@ -37,25 +38,25 @@ export const MEGA_LIST = [
         group: [
             {
                 id: uuidv4(),
-                title: 'SCIFI/FANTASY',
-                items: [
-                    { id: uuidv4(), label: 'The Departed', to: '/products/the-departed' },
-                    { id: uuidv4(), label: 'The Wolf of Wall Street', to: '/products/wolf-of-wall-street' },
-                    { id: uuidv4(), label: 'The Shawshank Redemption', to: '/products/shawshank-redemption' },
-                    { id: uuidv4(), label: 'Saving Private Ryan', to: '/products/saving-private-ryan' },
+                title: 'downhill bike',
+                children: [
+                    { id: uuidv4(), title: 'The Departed', to: '/products/the-departed' },
+                    { id: uuidv4(), title: 'The Wolf of Wall Street', to: '/products/wolf-of-wall-street' },
+                    { id: uuidv4(), title: 'The Shawshank Redemption', to: '/products/shawshank-redemption' },
+                    { id: uuidv4(), title: 'Saving Private Ryan', to: '/products/saving-private-ryan', badge: 'sale' },
                 ],
             },
             {
                 id: uuidv4(),
-                title: "EDITOR'S PICKS",
-                items: [
-                    { id: uuidv4(), label: 'Inception', to: '/products/inception' },
-                    { id: uuidv4(), label: 'The Hobbit', to: '/products/the-hobbit' },
-                    { id: uuidv4(), label: 'The Empire Strikes Back', to: '/products/empire-strikes-back' },
-                    { id: uuidv4(), label: 'The Dark Knight', to: '/products/the-dark-knight' },
-                    { id: uuidv4(), label: 'Terminator 2: Judgment Day', to: '/products/terminator-2' },
-                    { id: uuidv4(), label: 'Jurassic Park', to: '/products/jurassic-park' },
-                    { id: uuidv4(), label: 'X-Men: First Class', to: '/products/x-men-first-class' },
+                title: 'children bike',
+                children: [
+                    { id: uuidv4(), title: 'Inception', to: '/products/inception' },
+                    { id: uuidv4(), title: 'The Hobbit', to: '/products/the-hobbit' },
+                    { id: uuidv4(), title: 'The Empire Strikes Back', to: '/products/empire-strikes-back', badge: 'new' },
+                    { id: uuidv4(), title: 'The Dark Knight', to: '/products/the-dark-knight' },
+                    { id: uuidv4(), title: 'Terminator 2: Judgment Day', to: '/products/terminator-2' },
+                    { id: uuidv4(), title: 'Jurassic Park', to: '/products/jurassic-park' },
+                    { id: uuidv4(), title: 'X-Men: First Class', to: '/products/x-men-first-class' },
                 ],
             },
         ],
@@ -65,27 +66,27 @@ export const MEGA_LIST = [
         group: [
             {
                 id: uuidv4(),
-                title: 'DRAMA',
-                items: [
-                    { id: uuidv4(), label: 'Inception', to: '/products/inception' },
-                    { id: uuidv4(), label: 'The Hobbit', to: '/products/the-hobbit' },
-                    { id: uuidv4(), label: 'The Empire Strikes Back', to: '/products/empire-strikes-back' },
-                    { id: uuidv4(), label: 'The Dark Knight', to: '/products/the-dark-knight' },
-                    { id: uuidv4(), label: 'Terminator 2: Judgment Day', to: '/products/terminator-2' },
-                    { id: uuidv4(), label: 'Jurassic Park', to: '/products/jurassic-park' },
-                    { id: uuidv4(), label: 'X-Men: First Class', to: '/products/x-men-first-class' },
+                title: 'highway bike',
+                children: [
+                    { id: uuidv4(), title: 'Inception', to: '/products/inception' },
+                    { id: uuidv4(), title: 'The Hobbit', to: '/products/the-hobbit', badge: 'hot' },
+                    { id: uuidv4(), title: 'The Empire Strikes Back', to: '/products/empire-strikes-back' },
+                    { id: uuidv4(), title: 'The Dark Knight', to: '/products/the-dark-knight' },
+                    { id: uuidv4(), title: 'Terminator 2: Judgment Day', to: '/products/terminator-2' },
+                    { id: uuidv4(), title: 'Jurassic Park', to: '/products/jurassic-park' },
+                    { id: uuidv4(), title: 'X-Men: First Class', to: '/products/x-men-first-class' },
                 ],
             },
             {
                 id: uuidv4(),
-                title: 'TOP ARTISTS',
-                items: [
-                    { id: uuidv4(), label: 'The Departed', to: '/products/the-departed' },
-                    { id: uuidv4(), label: 'The Wolf of Wall Street', to: '/products/wolf-of-wall-street' },
-                    { id: uuidv4(), label: 'The Shawshank Redemption', to: '/products/shawshank-redemption' },
-                    { id: uuidv4(), label: 'Saving Private Ryan', to: '/products/saving-private-ryan' },
-                    { id: uuidv4(), label: 'Inception', to: '/products/inception' },
-                    { id: uuidv4(), label: 'The Hobbit', to: '/products/the-hobbit' },
+                title: 'parts',
+                children: [
+                    { id: uuidv4(), title: 'The Departed', to: '/products/the-departed' },
+                    { id: uuidv4(), title: 'The Wolf of Wall Street', to: '/products/wolf-of-wall-street' },
+                    { id: uuidv4(), title: 'The Shawshank Redemption', to: '/products/shawshank-redemption' },
+                    { id: uuidv4(), title: 'Saving Private Ryan', to: '/products/saving-private-ryan' },
+                    { id: uuidv4(), title: 'Inception', to: '/products/inception' },
+                    { id: uuidv4(), title: 'The Hobbit', to: '/products/the-hobbit' },
                 ],
             },
         ],

@@ -28,10 +28,7 @@ export const MenuBaseItem = ({ className, content, item, nested }: MenuBaseItemP
 
     if (hasChildren || content) {
         return (
-            <NavigationMenu.Item
-                className={className}
-                value={item.title}
-            >
+            <NavigationMenu.Item className={className}>
                 <NavigationMenu.Trigger className={tw.trigger()}>
                     {item.title}
                     <NavigationMenu.Icon>

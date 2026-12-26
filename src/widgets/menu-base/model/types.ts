@@ -1,4 +1,4 @@
-import type { ReactNode, RefObject } from 'react';
+import type { ReactNode } from 'react';
 
 interface MenuBaseChildren {
     id: string;
@@ -17,4 +17,27 @@ export interface MenuBaseItemProps {
     nested?: boolean;
     content?: ReactNode;
     item: MenuBaseChildren;
+}
+
+export interface MenuBaseBadgeProps {
+    flag?: 'sale' | 'new' | 'hot';
+}
+
+//MegaList
+export interface MegaMenuLink {
+    id: string;
+    title: string;
+    to: string;
+    badge?: MenuBaseBadgeProps['flag'];
+}
+
+export interface MegaMenuGroup {
+    id: string;
+    title: string;
+    children: MegaMenuLink[];
+}
+
+export interface MegaMenuColumn {
+    id: string;
+    group: MegaMenuGroup[];
 }

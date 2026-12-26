@@ -1,6 +1,7 @@
 import { megaListStyles } from './styles';
 import { NavigationMenu } from '@base-ui/react/navigation-menu';
 import { Link } from 'react-router-dom';
+import { MenuBaseBadge } from './MenuBaseBadge';
 import { MEGA_LIST } from '../config/mega-list';
 
 export const MenuBaseMegaList = () => {
@@ -21,7 +22,7 @@ export const MenuBaseMegaList = () => {
                             >
                                 <h4 className={tw.title()}>{group.title}</h4>
                                 <ul className={tw.list()}>
-                                    {group.items.map((item) => (
+                                    {group.children.map((item) => (
                                         <li
                                             className={tw.item()}
                                             key={item.id}
@@ -34,8 +35,9 @@ export const MenuBaseMegaList = () => {
                                                     />
                                                 }
                                             >
-                                                {item.label}
+                                                {item.title}
                                             </NavigationMenu.Link>
+                                            {item.badge && <MenuBaseBadge flag={item.badge} />}
                                         </li>
                                     ))}
                                 </ul>

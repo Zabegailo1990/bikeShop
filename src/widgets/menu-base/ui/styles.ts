@@ -4,10 +4,11 @@ import { tv } from 'tailwind-variants';
 const rootBaseUiStyles = `min-w-max`;
 
 //prettier-ignore
-const portalBaseUiStyles = `pointer-events-none absolute inset-0 overflow-x-clip`;
+const portalBaseUiStyles = `pointer-events-none absolute inset-0 overflow-x-clip z-10`;
 
 //prettier-ignore
 const positionerBaseUiStyles = `
+    my-0 mx-auto
     pointer-events-auto
     h-[var(--positioner-height)] 
     w-[var(--positioner-width)] 
@@ -112,6 +113,7 @@ const viewportBaseUiStyles = `relative h-full w-full overflow-hidden`;
 
 export const styles = tv({
     slots: {
+        wrapper: `pointer-events-none absolute inset-0 -z-10 flex items-center`,
         base: rootBaseUiStyles,
         list: `flex`,
         item: ``,
@@ -156,9 +158,23 @@ export const megaListStyles = tv({
         inner: `flex gap-x-[34px] p-[20px]`,
         column: ``,
         group: `font-open-sans not-last:mb-[30px]`,
-        title: `font-montserrat mb-[8px] text-[12px] font-medium text-[#1e1e1e]`,
+        title: `font-montserrat mb-[8px] text-[12px] font-medium text-[#1e1e1e] uppercase`,
         list: ``,
-        item: `text-[11px] not-last:mb-[8px]`,
+        item: `flex items-center text-[11px] not-last:mb-[8px]`,
         button: `font-open-sans text-[#5c5c5c]`,
+    },
+});
+
+//для MenuBaseBadge
+export const MenuBaseBadgeStyles = tv({
+    slots: {
+        base: `font-open-sans pointer-events-none relative ml-[14px] inline-flex h-[16px] w-[26px] items-center justify-center rounded-[2px] text-[11px] text-white before:absolute before:left-0 before:h-[4px] before:w-[4px] before:-translate-x-1/2 before:rotate-45 before:bg-amber-300`,
+    },
+    variants: {
+        flag: {
+            sale: `bg-[#74b65f] before:bg-[#74b65f]`,
+            hot: `bg-[#d24a43] before:bg-[#d24a43]`,
+            new: `bg-[#6ac0f3] before:bg-[#6ac0f3]`,
+        },
     },
 });
