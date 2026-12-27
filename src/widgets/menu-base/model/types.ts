@@ -19,6 +19,7 @@ export interface MenuBaseItemProps {
     item: MenuBaseChildren;
 }
 
+//MenuBaseBadge
 export interface MenuBaseBadgeProps {
     flag?: 'sale' | 'new' | 'hot';
 }
