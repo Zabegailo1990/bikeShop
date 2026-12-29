@@ -42,3 +42,8 @@ export interface MegaMenuColumn {
     id: string;
     group: MegaMenuGroup[];
 }
+
+//MenuBase
+export interface MenuBaseProps {
+    className?: string;
+}

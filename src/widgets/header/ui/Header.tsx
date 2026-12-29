@@ -4,7 +4,7 @@ import { Container } from '@/shared/ui/container';
 import { Icon } from '@/shared/ui/icon';
 import { Logo } from '@/shared/ui/logo';
 
-export const Header = ({ onOpen, megaMenuSlot }: HeaderProps) => {
+export const Header = ({ onOpen, megaMenuSlot, loginPopoverSlot, cartPopoverSlot }: HeaderProps) => {
     const tw = styles();
 
     return (
@@ -23,7 +23,11 @@ export const Header = ({ onOpen, megaMenuSlot }: HeaderProps) => {
                     </button>
                     <div className={tw.row()}>
                         <Logo className={tw.logo()} />
-                        {megaMenuSlot}
+                        <div className={tw.menuBase()}>{megaMenuSlot}</div>
+                    </div>
+                    <div className={tw.row()}>
+                        {loginPopoverSlot}
+                        {cartPopoverSlot}
                     </div>
                 </div>
             </Container>

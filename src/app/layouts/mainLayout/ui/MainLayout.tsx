@@ -7,8 +7,8 @@ import { Menu } from '@/widgets/menu';
 import { useClickOutside } from '@/shared/lib/hooks/useClickOutside';
 import { Overlay } from '@/shared/ui/overlay';
 import { MotionBox } from '@/shared/ui/motion-box';
-import { MegaMenu } from '@/widgets/mega-menu/ui/MegaMenu';
 import { MenuBase } from '@/widgets/menu-base';
+import { CartPopover } from '@/widgets/cart-popover/ui/CartPopover';
 
 export const MainLayout = () => {
     const tw = styles();
@@ -25,6 +25,7 @@ export const MainLayout = () => {
             <Header
                 onOpen={openMenu}
                 megaMenuSlot={<MenuBase />}
+                cartPopoverSlot={<CartPopover />}
             />
             <MotionBox
                 className={tw.menu()}

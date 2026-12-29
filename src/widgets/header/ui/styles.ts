@@ -8,6 +8,8 @@ export const styles = tv({
         iconMenu: `h-[14px] w-[18px]`,
         row: `flex items-center`,
         logo: `translate-y-[-4px] md:mr-[60px]`,
-        iconBag: ``,
+        menuBase: `hidden md:block`,
+        cartPopover: ``,
+        loginPopover: ``,
     },
 });

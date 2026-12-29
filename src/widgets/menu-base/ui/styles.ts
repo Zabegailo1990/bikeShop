@@ -168,7 +168,7 @@ export const megaListStyles = tv({
 //для MenuBaseBadge
 export const MenuBaseBadgeStyles = tv({
     slots: {
-        base: `font-open-sans pointer-events-none relative ml-[14px] inline-flex h-[16px] w-[26px] items-center justify-center rounded-[2px] text-[11px] text-white before:absolute before:left-0 before:h-[4px] before:w-[4px] before:-translate-x-1/2 before:rotate-45 before:bg-amber-300`,
+        base: `font-open-sans relative ml-[14px] inline-flex h-[16px] w-[26px] items-center justify-center rounded-[2px] text-[11px] text-white select-none before:absolute before:left-0 before:h-[4px] before:w-[4px] before:-translate-x-1/2 before:rotate-45 before:bg-amber-300`,
     },
     variants: {
         flag: {
